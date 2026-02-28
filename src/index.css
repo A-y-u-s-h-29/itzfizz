@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Custom animations and utilities */
+@layer utilities {
+  .transform-gpu {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+}
+
+/* Smooth scrolling for the whole page */
+html {
+  scroll-behavior: smooth;
+}
